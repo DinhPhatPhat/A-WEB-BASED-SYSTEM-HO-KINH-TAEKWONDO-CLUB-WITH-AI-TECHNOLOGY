@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/DinhPhatPhat/HoKinhTaekwondo-DA_CNTT2
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/TuanMatAcc/HoKinh_FE
